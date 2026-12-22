@@ -13,3 +13,7 @@ Ny endring for å teste PR-flyten mot main på nytt.
 ## Prøve av BAS-8
 
 Denne linja er lagt til for å prøve at `pr_merge` foreslår en merge, og at eier godkjenner den fra nettleseren.
+
+## Prøve av /venter og kvitteringen
+
+Forslag fra en agent, rad i /venter, godkjenning og oppfrisking uten ny innsending.
