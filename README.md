@@ -9,3 +9,7 @@ Endring for å teste PR-flyten mot main.
 ## DRI-31 (ny PR)
 
 Ny endring for å teste PR-flyten mot main på nytt.
+
+## Prøve av BAS-8
+
+Denne linja er lagt til for å prøve at `pr_merge` foreslår en merge, og at eier godkjenner den fra nettleseren.
