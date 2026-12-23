@@ -18,3 +18,4 @@ Denne linja er lagt til for å prøve at `pr_merge` foreslår en merge, og at ei
 
 Forslag fra en agent, rad i /venter, godkjenning og oppfrisking uten ny innsending.
 Prøve 2026-12-23: Bas tar imot og merger etter flyttingen til evengul-ops.
+Prøve 2026-12-23: regelsettet i evengul-ops (DRI-9).
