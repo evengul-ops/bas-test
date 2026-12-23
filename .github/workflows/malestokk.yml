@@ -1,0 +1,26 @@
+# Prøve B i DRI-9: påkrevd workflow fra en låst ref. Rød når PR-en har fila rod.txt.
+name: malestokk
+on: pull_request
+permissions:
+  contents: read
+jobs:
+  malestokk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Målestokk v1
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+          WF_REF: ${{ github.workflow_ref }}
+          WF_SHA: ${{ github.workflow_sha }}
+        run: |
+          echo "MALESTOKK=v1 repo=$GITHUB_REPOSITORY"
+          echo "workflow_ref=$WF_REF"
+          echo "workflow_sha=$WF_SHA"
+          filer=$(gh api "repos/$GITHUB_REPOSITORY/contents?ref=$HEAD" --jq '.[].name')
+          if grep -qx rod.txt <<<"$filer"; then
+            echo "::error::rod.txt finnes, så målestokken er rød"
+            exit 1
+          fi
+          echo "Grønn"
