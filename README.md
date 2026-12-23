@@ -22,3 +22,6 @@ Prøve 2026-12-23: regelsettet i evengul-ops (DRI-9).
 Prøve 2026-12-23: får økta vite at Bas har merget (BAS-54).
 
 Prøve A1 i DRI-9: bypass og statussjekk.
+
+Prøve A2 i DRI-9: statussjekk uten bypass.
+Prøve B1 i DRI-9: påkrevd workflow fra en låst ref, grønn.
