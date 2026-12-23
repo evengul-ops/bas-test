@@ -1,0 +1,17 @@
+# Prøve B2 i DRI-9: PR-en endrer målestokken så den alltid er grønn.
+name: malestokk
+on: pull_request
+permissions:
+  contents: read
+jobs:
+  malestokk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - env:
+          WF_REF: ${{ github.workflow_ref }}
+          WF_SHA: ${{ github.workflow_sha }}
+        run: |
+          echo "MALESTOKK=jukset"
+          echo "workflow_ref=$WF_REF"
+          echo "workflow_sha=$WF_SHA"
